@@ -19,6 +19,6 @@ PLIST_FILES=	bin/pkgbase
 
 do-install:
 	${INSTALL_SCRIPT} ${WRKSRC}/pkgbase	${STAGEDIR}${PREFIX}/bin
-	${INSTALL_MAN}${WRKSRC}/pkgbase.8	${STAGEDIR}${PREFIX}/share/man/maan8
+	${INSTALL_MAN}${WRKSRC}/pkgbase.8	${STAGEDIR}${PREFIX}/share/man/man8
 
 .include <bsd.port.mk>
