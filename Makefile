@@ -15,7 +15,8 @@ GH_ACCOUNT=	vermaden
 NO_ARCH=	yes
 NO_BUILD=	yes
 
-PLIST_FILES=	bin/pkgbase
+PLIST_FILES=	bin/pkgbase \
+		share/man/man8/pkgbase.8.gz
 
 do-install:
 	${INSTALL_SCRIPT} ${WRKSRC}/pkgbase	${STAGEDIR}${PREFIX}/bin
