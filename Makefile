@@ -1,5 +1,5 @@
 PORTNAME=	pkgbase
-DISTVERSION=	1.1
+DISTVERSION=	1.2
 CATEGORIES=	sysutils
 
 MAINTAINER=	cryx-ports@h3q.com
@@ -19,5 +19,6 @@ PLIST_FILES=	bin/pkgbase
 
 do-install:
 	${INSTALL_SCRIPT} ${WRKSRC}/pkgbase	${STAGEDIR}${PREFIX}/bin
+	${INSTALL_MAN}${WRKSRC}/pkgbase.8	${STAGEDIR}${PREFIX}/share/man/maan8
 
 .include <bsd.port.mk>
