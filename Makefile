@@ -1,5 +1,5 @@
 PORTNAME=	pkgbase
-DISTVERSION=	1.3
+DISTVERSION=	1.5
 CATEGORIES=	sysutils
 
 MAINTAINER=	cryx-ports@h3q.com
